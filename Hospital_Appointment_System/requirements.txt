@@ -1,0 +1,4 @@
+
+# Hospital Appointment Management System
+# Uses Python built-in libraries only.
+# No external packages are required.
